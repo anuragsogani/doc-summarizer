@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+.env
+
+# Pytest cache
+.pytest_cache/
+
+# Model checkpoints and weights
+checkpoints/
+models/
+
+# Streamlit config and logs
+.streamlit/
+*.log
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE configurations
+.vscode/
+.idea/
+.DS_Store
